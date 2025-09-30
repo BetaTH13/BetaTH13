@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hi, I’m BetaTH13
+
+I'm a software engineer and student at ZHAW, passionate about building robust solutions and continuously learning new technologies.
+
+## 🛠️ Skills & Technologies
+
+**Currently working with:**
+- C#
+- Angular
+- Entity Framework
+- MS SQL
+- Docker
+- Kubernetes
+
+**Previously experienced with:**
+- Java
+- Spring Boot
+- Keycloak
+- MySQL
+
+**Other strengths:**
+- CI/CD Pipelines
+
+## 🎮 Interests
+
+When I'm not coding, you’ll find me gaming—everything from action-adventures to challenging puzzle games!
 
 <!--
-**BetaTH13/BetaTH13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Want to know more or see my work? Check out my pinned repositories!
 -->
